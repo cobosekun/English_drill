@@ -1,0 +1,283 @@
+import type { WritingQuestion } from "@/types/writing";
+
+export const writingQuestions: WritingQuestion[] = [
+  // ─── 5級 ─────────────────────────────────────────────────────────────────
+  {
+    level: "5級",
+    sentence: "I wake up every _____ and eat breakfast.",
+    blankWord: "morning",
+    choices: ["morning", "water", "book", "music"],
+    translation: "私は毎_____起きて朝ごはんを食べます。",
+  },
+  {
+    level: "5級",
+    sentence: "My favorite _____ is soccer. I play it every weekend.",
+    blankWord: "sport",
+    choices: ["sport", "door", "rain", "paper"],
+    translation: "私のお気に入りの_____はサッカーです。毎週末にやっています。",
+  },
+  {
+    level: "5級",
+    sentence: "She always says 'thank you' because she is very _____.",
+    blankWord: "kind",
+    choices: ["kind", "water", "school", "train"],
+    translation: "彼女はとても_____なのでいつも「ありがとう」と言います。",
+  },
+  {
+    level: "5級",
+    sentence: "I like to _____ books at the library after school.",
+    blankWord: "read",
+    choices: ["read", "eat", "run", "open"],
+    translation: "私は放課後、図書館で本を_____のが好きです。",
+  },
+  {
+    level: "5級",
+    sentence: "My dog is _____ and always happy to see me.",
+    blankWord: "friendly",
+    choices: ["friendly", "heavy", "broken", "rainy"],
+    translation: "私の犬は_____で、いつも私に会うと喜びます。",
+  },
+
+  // ─── 4級 ─────────────────────────────────────────────────────────────────
+  {
+    level: "4級",
+    sentence: "She visits her grandmother every _____ and helps with shopping.",
+    blankWord: "weekend",
+    choices: ["weekend", "language", "economy", "culture"],
+    translation: "彼女は毎_____祖母を訪ね、買い物を手伝います。",
+  },
+  {
+    level: "4級",
+    sentence: "He _____ how to cook Japanese food from his grandmother.",
+    blankWord: "learned",
+    choices: ["learned", "forgot", "ignored", "broken"],
+    translation: "彼は祖母から日本料理の作り方を_____。",
+  },
+  {
+    level: "4級",
+    sentence: "The restaurant is very _____ because the food is so delicious.",
+    blankWord: "popular",
+    choices: ["popular", "empty", "expensive", "closed"],
+    translation: "その店は料理がとてもおいしいのでとても_____です。",
+  },
+  {
+    level: "4級",
+    sentence: "I bought a new _____ to take pictures on my school trip.",
+    blankWord: "camera",
+    choices: ["camera", "problem", "language", "weather"],
+    translation: "修学旅行で写真を撮るために新しい_____を買いました。",
+  },
+  {
+    level: "4級",
+    sentence: "She was very _____ because she had not eaten since morning.",
+    blankWord: "hungry",
+    choices: ["hungry", "happy", "quiet", "excited"],
+    translation: "彼女は朝から何も食べていなかったのでとても_____でした。",
+  },
+
+  // ─── 3級 ─────────────────────────────────────────────────────────────────
+  {
+    level: "3級",
+    sentence: "It is important to _____ the environment for future generations.",
+    blankWord: "protect",
+    choices: ["protect", "ignore", "destroy", "waste"],
+    translation: "将来の世代のために環境を_____することが大切です。",
+  },
+  {
+    level: "3級",
+    sentence: "Regular exercise can significantly _____ your health.",
+    blankWord: "improve",
+    choices: ["improve", "damage", "reduce", "ignore"],
+    translation: "定期的な運動はあなたの健康を大幅に_____できます。",
+  },
+  {
+    level: "3級",
+    sentence: "She has a _____ personality that everyone around her loves.",
+    blankWord: "cheerful",
+    choices: ["cheerful", "gloomy", "ancient", "heavy"],
+    translation: "彼女は周りの人みんなが大好きな_____な性格をしています。",
+  },
+  {
+    level: "3級",
+    sentence: "The festival created a very _____ atmosphere in the whole town.",
+    blankWord: "festive",
+    choices: ["festive", "gloomy", "silent", "rigid"],
+    translation: "そのお祭りは町全体にとても_____な雰囲気を生み出しました。",
+  },
+  {
+    level: "3級",
+    sentence: "She felt _____ after running five kilometers without stopping.",
+    blankWord: "exhausted",
+    choices: ["exhausted", "refreshed", "bored", "confused"],
+    translation: "彼女は止まらずに5キロメートル走った後、_____と感じました。",
+  },
+  {
+    level: "3級",
+    sentence: "The documentary was both _____ and very entertaining.",
+    blankWord: "informative",
+    choices: ["informative", "dull", "brief", "noisy"],
+    translation: "そのドキュメンタリーは_____でかつとても娯楽的でもありました。",
+  },
+
+  // ─── 準2級 ───────────────────────────────────────────────────────────────
+  {
+    level: "準2級",
+    sentence: "The new technology will greatly _____ the way we communicate.",
+    blankWord: "transform",
+    choices: ["transform", "ignore", "copy", "delay"],
+    translation: "新しい技術は私たちのコミュニケーションの方法を大きく_____でしょう。",
+  },
+  {
+    level: "準2級",
+    sentence: "He spoke in a very _____ voice during the presentation.",
+    blankWord: "confident",
+    choices: ["confident", "confused", "hungry", "distant"],
+    translation: "彼はプレゼンテーション中にとても_____な声で話しました。",
+  },
+  {
+    level: "準2級",
+    sentence: "The city has a very _____ public transportation system.",
+    blankWord: "efficient",
+    choices: ["efficient", "broken", "ancient", "narrow"],
+    translation: "その都市はとても_____な公共交通機関を持っています。",
+  },
+  {
+    level: "準2級",
+    sentence: "His _____ attitude helped him overcome many difficulties.",
+    blankWord: "optimistic",
+    choices: ["optimistic", "pessimistic", "nervous", "lazy"],
+    translation: "彼の_____な態度が多くの困難を乗り越えるのに役立ちました。",
+  },
+  {
+    level: "準2級",
+    sentence: "We need to _____ our natural resources more carefully.",
+    blankWord: "manage",
+    choices: ["manage", "ignore", "destroy", "delay"],
+    translation: "私たちは天然資源をより慎重に_____する必要があります。",
+  },
+  {
+    level: "準2級",
+    sentence: "The company decided to _____ its international operations next year.",
+    blankWord: "expand",
+    choices: ["expand", "reduce", "ignore", "copy"],
+    translation: "その会社は来年、国際事業を_____することにしました。",
+  },
+
+  // ─── 2級 ─────────────────────────────────────────────────────────────────
+  {
+    level: "2級",
+    sentence: "The scientist made a _____ discovery that completely changed medicine.",
+    blankWord: "remarkable",
+    choices: ["remarkable", "ordinary", "boring", "narrow"],
+    translation: "その科学者は医学を完全に変えた_____な発見をしました。",
+  },
+  {
+    level: "2級",
+    sentence: "She decided to _____ her career goals despite all the obstacles.",
+    blankWord: "pursue",
+    choices: ["pursue", "abandon", "borrow", "freeze"],
+    translation: "彼女はあらゆる障害にもかかわらず、キャリアの目標を_____することにしました。",
+  },
+  {
+    level: "2級",
+    sentence: "The old bridge was too _____ to support the weight of heavy trucks.",
+    blankWord: "fragile",
+    choices: ["fragile", "sturdy", "colorful", "recent"],
+    translation: "その古い橋は重いトラックの重さを支えるには_____すぎました。",
+  },
+  {
+    level: "2級",
+    sentence: "We must consider the _____ implications of using AI in healthcare.",
+    blankWord: "ethical",
+    choices: ["ethical", "simple", "visual", "random"],
+    translation: "医療にAIを使用することの_____な意味合いを考慮しなければなりません。",
+  },
+  {
+    level: "2級",
+    sentence: "Reading widely can greatly _____ your vocabulary and writing skills.",
+    blankWord: "enrich",
+    choices: ["enrich", "reduce", "confuse", "replace"],
+    translation: "幅広く読むことはあなたの語彙と文章力を大いに_____できます。",
+  },
+  {
+    level: "2級",
+    sentence: "The museum has an _____ collection of ancient art from around the world.",
+    blankWord: "extensive",
+    choices: ["extensive", "limited", "broken", "cheap"],
+    translation: "その美術館は世界中の古代美術の_____なコレクションを持っています。",
+  },
+
+  // ─── 準1級 ───────────────────────────────────────────────────────────────
+  {
+    level: "準1級",
+    sentence: "Learning a new language requires a great deal of _____ and dedication.",
+    blankWord: "perseverance",
+    choices: ["perseverance", "furniture", "silence", "weather"],
+    translation: "新しい言語を学ぶには多大な_____と献身が必要です。",
+  },
+  {
+    level: "準1級",
+    sentence: "The team showed great _____ by recovering quickly after their defeat.",
+    blankWord: "resilience",
+    choices: ["resilience", "laziness", "confusion", "distance"],
+    translation: "チームは敗北後すぐに立ち直ることで素晴らしい_____を見せました。",
+  },
+  {
+    level: "準1級",
+    sentence: "His _____ speech moved the entire audience to tears.",
+    blankWord: "eloquent",
+    choices: ["eloquent", "awkward", "noisy", "distant"],
+    translation: "彼の_____なスピーチは聴衆全員を感動させて涙を流させました。",
+  },
+  {
+    level: "準1級",
+    sentence: "The instructions were so _____ that nobody could understand what to do.",
+    blankWord: "ambiguous",
+    choices: ["ambiguous", "clear", "short", "colorful"],
+    translation: "その指示はあまりにも_____で、誰もどうすればいいか理解できませんでした。",
+  },
+  {
+    level: "準1級",
+    sentence: "The crisis acted as a _____ for fundamental reforms in the industry.",
+    blankWord: "catalyst",
+    choices: ["catalyst", "barrier", "reward", "symbol"],
+    translation: "その危機は業界の根本的な改革の_____として機能しました。",
+  },
+
+  // ─── 1級 ─────────────────────────────────────────────────────────────────
+  {
+    level: "1級",
+    sentence: "She is very _____ about every detail, never leaving anything to chance.",
+    blankWord: "meticulous",
+    choices: ["meticulous", "careless", "noisy", "distant"],
+    translation: "彼女は細部にわたってとても_____で、決して偶然に任せることはありません。",
+  },
+  {
+    level: "1級",
+    sentence: "The new app has become _____, appearing on almost every smartphone.",
+    blankWord: "ubiquitous",
+    choices: ["ubiquitous", "obsolete", "trivial", "scarce"],
+    translation: "その新しいアプリはほぼすべてのスマートフォンに現れ、_____になりました。",
+  },
+  {
+    level: "1級",
+    sentence: "His _____ analysis of the political situation impressed all the experts.",
+    blankWord: "incisive",
+    choices: ["incisive", "vague", "ordinary", "nervous"],
+    translation: "政治的状況に対する彼の_____な分析はすべての専門家を感動させました。",
+  },
+  {
+    level: "1級",
+    sentence: "The philosopher's arguments were criticized for being overly _____ and hard to apply.",
+    blankWord: "esoteric",
+    choices: ["esoteric", "practical", "simple", "popular"],
+    translation: "その哲学者の議論は難解すぎて応用しにくいと批判されました。",
+  },
+  {
+    level: "1級",
+    sentence: "Critics accused the politician of using _____ to hide the real problems.",
+    blankWord: "rhetoric",
+    choices: ["rhetoric", "evidence", "logic", "silence"],
+    translation: "批評家たちはその政治家が本当の問題を隠すために_____を使っていると非難しました。",
+  },
+];
